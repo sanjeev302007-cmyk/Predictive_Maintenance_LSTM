@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predictive Maintenance Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Predictive Maintenance System</h1>
+        <p>AI-Based Equipment Health Monitoring</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to the Dashboard</h2>
+            <p>Monitor engine health using LSTM and Autoencoder deep learning models.</p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h2>LSTM Model</h2>
+                <p>Predict the Remaining Useful Life (RUL) of an engine.</p>
+                <a href="/rul">Open RUL Prediction</a>
+            </div>
+
+            <div class="card">
+                <h2>Autoencoder Model</h2>
+                <p>Detect unusual patterns in engine sensor readings.</p>
+                <a href="/anomaly">Open Anomaly Detection</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Predictive Maintenance Using LSTM Deep Learning | FD001</p>
+    </footer>
+
+</body>
+</html>

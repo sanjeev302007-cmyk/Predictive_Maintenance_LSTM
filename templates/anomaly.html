@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anomaly Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Autoencoder - Anomaly Detection</h1>
+    <p>NASA CMAPSS FD001 Dataset</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Evaluation Results</h2>
+        <p>Total Test Observations: 13,096</p>
+        <p>Flagged Observations: 808</p>
+        <p>Flagged Percentage: 6.17%</p>
+        <p>Anomaly Threshold: 0.00515639</p>
+    </section>
+
+    <section class="card">
+        <h2>Anomaly Score Distribution</h2>
+        <img src="{{ url_for('static', filename='images/autoencoder_anomaly_histogram_FD001.png') }}"
+             alt="Anomaly histogram" width="100%">
+    </section>
+
+    <section class="card">
+        <h2>Engine-wise Anomaly Scores</h2>
+        <img src="{{ url_for('static', filename='images/autoencoder_anomaly_engines_FD001.png') }}"
+             alt="Engine anomaly graph" width="100%">
+    </section>
+
+    <a href="/">Back to Dashboard</a>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "subset": "FD001",
+  "seed": 42,
+  "batch_size": 64,
+  "max_epochs": 100,
+  "epochs_run": 30,
+  "best_epoch": 20,
+  "train_minutes": 4.76,
+  "n_features": 91,
+  "window_size": 30,
+  "train_windows": 14459,
+  "val_windows": 3272,
+  "validation_metrics": {
+    "rmse": 12.49282169342041,
+    "mae": 9.249882698059082,
+    "r2": 0.9089575661680691
+  },
+  "baseline_validation_metrics": {
+    "rmse": 41.65510559082031,
+    "mae": 36.51126480102539,
+    "r2": -0.012183539211825245
+  },
+  "model_file": "lstm_rul_FD001.keras"
+}

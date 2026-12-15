@@ -1,0 +1,11 @@
+{
+    "subset": "FD001",
+    "total_test_observations": 13096,
+    "total_engines": 100,
+    "flagged_observations": 808,
+    "normal_observations": 12288,
+    "flagged_percentage": 6.169822846670739,
+    "mean_reconstruction_error": 0.002623098438591472,
+    "max_reconstruction_error": 0.02523284845606681,
+    "anomaly_threshold": 0.005156386652832528
+}

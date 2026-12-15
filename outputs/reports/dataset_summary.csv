@@ -1,0 +1,5 @@
+subset,train_rows,train_engines,test_rows,test_engines,rul_labels,train_missing,test_missing,train_min_cycles,train_mean_cycles,train_max_cycles,test_min_cycles,num_constant_cols,constant_cols
+FD001,20631,100,13096,100,100,0,0,128,206.3,362,31,7,"op_setting_3, sensor_1, sensor_5, sensor_10, sensor_16, sensor_18, sensor_19"
+FD002,53759,260,33991,259,259,0,0,128,206.8,378,21,0,none
+FD003,24720,100,16596,100,100,0,0,145,247.2,525,38,6,"op_setting_3, sensor_1, sensor_5, sensor_16, sensor_18, sensor_19"
+FD004,61249,249,41214,248,248,0,0,128,246.0,543,19,0,none

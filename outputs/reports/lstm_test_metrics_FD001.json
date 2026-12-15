@@ -1,0 +1,43 @@
+{
+  "subset": "FD001",
+  "official_last_window": {
+    "rmse": 12.993285179138184,
+    "mae": 9.885968208312988,
+    "r2": 0.8948696224376828
+  },
+  "official_vs_uncapped_labels": {
+    "rmse": 14.347994225038928,
+    "mae": 10.95596830368042,
+    "r2": 0.8807872127219389
+  },
+  "all_windows": {
+    "rmse": 13.362283706665039,
+    "mae": 10.158493041992188,
+    "r2": 0.7979408383067648
+  },
+  "baseline_last_window": {
+    "rmse": 40.6854362487793,
+    "mae": 35.00188446044922,
+    "r2": -0.03078532661798361
+  },
+  "nasa_score": 327.3101086365319,
+  "late_predictions": 58,
+  "early_predictions": 42,
+  "targets": {
+    "rmse": 15.0,
+    "mae": 11.0,
+    "r2": 0.8
+  },
+  "targets_met": {
+    "rmse": true,
+    "mae": true,
+    "r2": true
+  },
+  "sample_engines": [
+    60,
+    61,
+    64,
+    90,
+    97
+  ]
+}

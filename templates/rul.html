@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUL Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Remaining Useful Life Prediction</h1>
+
+        <p>Predict the remaining useful life of an aircraft engine using the LSTM model.</p>
+
+        <div class="card">
+
+            <h2>Enter Engine Details</h2>
+
+            <form action="/predict" method="POST">
+
+                <label for="engine_id">Engine ID (1–100):</label>
+
+                <input
+                    type="number"
+                    id="engine_id"
+                    name="engine_id"
+                    min="1"
+                    max="100"
+                    required
+                >
+
+                <button type="submit">Predict RUL</button>
+
+            </form>
+
+        </div>
+
+        {% if prediction is defined and prediction is not none %}
+
+        <div class="card">
+
+            <h2>Prediction Result</h2>
+
+            <p><strong>Engine ID:</strong> {{ engine_id }}</p>
+
+            <h2>{{ prediction }} cycles</h2>
+
+            <p>Predicted Remaining Useful Life</p>
+
+            <h3>Engine Condition: {{ condition }}</h3>
+
+        </div>
+
+        {% endif %}
+
+        {% if error %}
+
+        <p style="color: red;">{{ error }}</p>
+
+        {% endif %}
+
+        <p><a href="/">Back to Dashboard</a></p>
+
+    </div>
+
+</body>
+</html>
